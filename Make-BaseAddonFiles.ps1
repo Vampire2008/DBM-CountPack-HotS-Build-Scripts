@@ -3,9 +3,9 @@ param ($Lang, $Author, $CurseProjectId, $WagoProjectId, $WowIProjectId)
 $outputDir = ".\DBM-CountPack-HotS-$Lang"
 
 $tocLines = @(
-    "## Interface: 110200",
-    "## Interface-Classic: 11507",
-    "## Interface-Mists: 50500",
+    "## Interface: 120000, 120001",
+    "## Interface-Classic: 11508",
+    "## Interface-Mists: 50503",
     "## Category: DBM",
     "## Title:|cffffe00a<|r|cffff7d0aDBM Media|r|cffffe00a>|r |cff308530Countpack HotS $Lang|r",
     "## Title-ruRU:|cffffe00a<|r|cffff7d0aDBM Медиа|r|cffffe00a>|r |cff308530Звуки отсчёта из HotS $Lang|r",
